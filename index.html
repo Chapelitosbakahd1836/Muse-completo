@@ -415,7 +415,7 @@
       <li><span class="check"><svg width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span>As 3 skills</li>
       <li><span class="check"><svg width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span>Personagem consistente</li>
       <li><span class="check"><svg width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span>Painel de progresso</li>
-      <li><span class="check"><svg width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span>4 aulas curtas</li>
+      <li><span class="check"><svg width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg></span>Aula de boas-vindas + instalação guiada passo a passo</li>
     </ul></div>
     <div class="price-card reveal">
       <h3>Avatar que Vende</h3>
@@ -465,10 +465,10 @@
   function clamp(v){ return Math.max(0, Math.min(1, v)); }
   function mix(a,b,t){ return a + (b-a)*t; }
   function smooth(t){ return t*t*(3-2*t); }
-  /* LINK DE COMPRA — troque aqui quando o checkout da Cakto existir.
-     Todos os botões de compra apontam para este endereço.
-     Enquanto for "#preco", eles levam para a seção de preço. */
-  var CHECKOUT_URL = "#preco";
+  /* LINK DE COMPRA — checkout real da Cakto.
+     Todos os botões de compra ([data-checkout]) apontam para este
+     endereço, na mesma aba. Para trocar o checkout, mude só aqui. */
+  var CHECKOUT_URL = "https://pay.cakto.com.br/tvhaqvr_1480328";
   document.querySelectorAll("[data-checkout]").forEach(function(a){ a.setAttribute("href", CHECKOUT_URL); });
 
   var approve = document.getElementById("approveBtn");
